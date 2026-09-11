@@ -25,3 +25,4 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------|----------------------------
 0   | [[Frasgird]]              | 0
 1   | [[Tony's board game website]]              | 0
+2   | [[Blizzard]]              | 0
