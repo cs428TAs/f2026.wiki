@@ -28,3 +28,7 @@ To create different Enemy AI, we would want to use the Strategy Pattern from 340
 - Shops to buy different items or Houses to visit for more story / free items
 - Mounted combatants such as pegasus knights or horse riders
 - Difficulty settings to make the game more suited to the player
+
+<br>
+
+Proposed by Tristan Weech
