@@ -29,3 +29,4 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Workout Tracker]]       | 0
 4   | [[Fire Emblem Game]]      | 0
 5   | [[Phone Macropad Stream Deck]] | 0
+6   | [[Choose Your Own Adventure Game]] | 0
