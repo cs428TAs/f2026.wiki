@@ -3,3 +3,5 @@ I have always been interested by the idea of representing files and folders as o
 While the exact design of the 3D space would be up to the group, we would essentially be making a 3D landscape so that you can see the folder tree all around you: parent folders below you, child folders/files above you, and sibling files/folders all around you. I think it would be a unique way of interacting with a file system and a pretty fun way to. It would also lend itself to a different understanding of the structure. For example, it could facilitate dragging a file to a sibling folder or file without using copy/paste or having two file interfaces open. Instead, it would be as easy as dragging over to the box next to you.
 
 For the 3D rendering, we would use [Three JS](https://threejs.org) to handle or objects and animations. We could implement this as a web app or as an electron desktop app (uses a browser under the hood to run the app).
+
+Author: Andrew Cambridge
