@@ -31,3 +31,4 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Phone Macropad Stream Deck]] | 0
 6   | [[Choose Your Own Adventure Game]] | 0
 7   | [[Community Run‐on stories]] | 0
+8   | [[3D File Structure Interface]] | 0
