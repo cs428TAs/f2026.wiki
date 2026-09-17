@@ -11,3 +11,5 @@ This could be implemented as a mobile app (iOS/Android) or a web app. We would n
 ## Possible Extra Things That Could Be Added Or Dropped
 
 Wishlists to track places you want to try, a custom color-coded map view, and integrations with reservation systems are some things that could be added.
+
+Proposed by Kyle Mak
