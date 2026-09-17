@@ -32,4 +32,4 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Choose Your Own Adventure Game]] | 0
 7   | [[Community Run‐on stories]] | 0
 8   | [[3D File Structure Interface]] | 0
-9   | [[Self-Hosted PDF Reader]] | 0
+9   | [[Self‐Hosted PDF Reader]] | 0
