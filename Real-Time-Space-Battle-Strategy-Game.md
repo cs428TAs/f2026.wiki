@@ -10,3 +10,12 @@ Minimum feature set:
 Possible future features
 * Fleet composition screen with point buy
 * Ship upgrades and customization
+
+Work
+* assets
+* server
+* client
+* battle ui
+* game navigation ui
+
+Proposed by Aidan Stay
