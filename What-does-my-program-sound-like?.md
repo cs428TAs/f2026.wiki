@@ -8,7 +8,7 @@ I love music so I wanted to do something that combined coding and music.
 * Each bar is a beat/bar of music. 
 
 ### Extra features:
-* Special variable/function names that let the user choose what note/chord they play so they write code that plays specific songs. 
+* Special variable/function names that let the user choose what note/chord they play so they write code that plays specific songs. (for example: nameing a funciton func_Amin plays an A minor chord)
 * Different datatypes get different instruments. 
 * Support for different languages. 
 * Different languages play in different keys. 
