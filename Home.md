@@ -46,3 +46,4 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Xplore]] | 0
 22 | [[Quizlet but actually good]] | 0
 23 | [SPACE RTS](https://github.com/cs428TAs/f2026/wiki/Real-Time-Space-Battle-Strategy-Game) | 1
+24 | [[TasteMaker]] | 0
