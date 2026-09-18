@@ -23,9 +23,8 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                   | # of members
 ----|---------------------------|----------------------------
-0   | [[Frasgird]]              | 0
-1   | [[Tony's board game website]]              | 0
-2   | [[Blizzard]]              | 0
+1   | [[Frasgird]]              | 0
+2   | [[Tony's board game website]]              | 0
 3   | [[Workout Tracker]]       | 0
 4   | [[Fire Emblem Game]]      | 0
 5   | [[Phone Macropad Stream Deck]] | 0
