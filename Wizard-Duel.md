@@ -18,4 +18,5 @@ I believe this project is feasible because it is a largely logic based game, avo
 
 <img width="416" height="226" alt="image" src="https://github.com/user-attachments/assets/77f7556a-2f22-4095-a8df-87a8a6770fd1" />
 
+
 *A project pitch by Bryce Lasson*
