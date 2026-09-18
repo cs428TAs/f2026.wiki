@@ -40,3 +40,4 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[FamilySearch Baby Name Generator]]  | 0
 16  | [[Hobbies Social Site]] | 0
 17  | [[Personal Finance Tracker]] | 0
+18  | [[An Alternative to Zybook and Boring Tutorials]] | 0
