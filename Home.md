@@ -41,7 +41,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Hobbies Social Site]] | 0
 17  | [[Personal Finance Tracker]] | 0
 18  | [[An Alternative to Zybook and Boring Tutorials]] | 0
-19  | [AI-Powered Conversation Moderation (a real project for a BYU professor](https://github.com/cs428TAs/f2026/wiki/AI%E2%80%90Powered-Conversation-Moderation) | 0
+19  | [AI-Powered Conversation Moderation (a real project for a BYU professor)](https://github.com/cs428TAs/f2026/wiki/AI%E2%80%90Powered-Conversation-Moderation) | 0
 20  | [[Wizard Duel]] | 0
 21  | [[Xplore]] | 0
 22 | [[Quizlet but actually good]] | 0
