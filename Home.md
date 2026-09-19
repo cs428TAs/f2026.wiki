@@ -44,7 +44,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [AI-Powered Conversation Moderation (a real project for a BYU professor)](https://github.com/cs428TAs/f2026/wiki/AI%E2%80%90Powered-Conversation-Moderation) | 0
 20  | [[Wizard Duel]] | 0
 21  | [[Xplore]] | 0
-22 | [[Quizlet but actually good]] | 0
+22 | [[Quizlet but actually good]] - Wiki can be found [here](https://github.com/ABCambridge/quizlet/wiki/Quizlet-But-Good-%E2%80%90-Home) | 0
 23 | [SPACE RTS](https://github.com/cs428TAs/f2026/wiki/Real-Time-Space-Battle-Strategy-Game) | 1
 24 | [[TasteMaker]] | 0
 25 | [[Trader Joe's Mobile App]] | 0
