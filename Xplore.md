@@ -1,5 +1,5 @@
 ### Project Pitch
-Think paper.io but with real life location data. Xplore is a progressive web app where users record trips they go on (categorized: walk, run, bike, drive, etc), to gain territory. Users can join groups, and steal territory, and have time based compititions.
+Think paper.io but with real life location data. Xplore is a progressive web app where users record trips they go on (categorized: walk, run, bike, drive, etc), to gain territory. Users can join groups, and steal territory, and have time based competitions.
 
 ### Main Challenges
 - How to request location data
@@ -8,9 +8,33 @@ Think paper.io but with real life location data. Xplore is a progressive web app
 - How to connect and map saved location data
 - Time based convex hull algorithms
 
-### Team Members
-- Abbie Barton
-- Bryce Lasson
-- Jocelyn Perucca
-- Josh Burgoyne
-- Mark Bird
+### Roles Responsibilities
+| Name | Role | Description |
+|------|-------|-------------|
+| Josh | Project Manager | Writes the weekly status report. Organizes team meetings and guides important decisions. Helps keep project on schedule |
+| Bryce | Chief Architect | Makes decisions about tech stack and code architecture. Leads development where needed. Takes notes during meetings |
+| Jocelyn | Head of QA | Manages and enforces code creation and approval processes |
+| Mark | DevOps Specialist | Sets up CI/CD pipelines, infrastructure resources, and distributes environment variables | 
+| Abbie | UI/UX Designer | Creates mockups and guides frontend deliverables to match |
+
+### Teams
+| Frontend | Backend |
+|----------|---------|
+| Josh     | Jocelyn |
+| Abbie    | Mark    |
+
+*Bryce: tbd based on project architecture*
+
+### To Do (9/21/26)
+- Bryce: Build test PWA app
+- Mark: Explore database options for geo location storage *and* comparison
+- Josh: Org Chart
+- Abbie: App mockups
+- Jocelyn: Pull request and code management processes (create an organization)
+
+### GitHub
+Mark: `mbird13`
+Josh: `joshuahala`
+Jocelyn: `jocelynperucca`
+Abbie: `abbie-barton`
+Bryce: `bolasson`
