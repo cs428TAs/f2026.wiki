@@ -1,17 +1,25 @@
 Welcome to the Fire Emblem Wiki.
 
-# Group Project
+# Overview
+info to add
 
-Organization Chart: 
+# Links
+- Organization Chart
+- [Github Link](https://github.com/BlueBomber49/FireEmblem2026)
 
-Github Link:
+# Research Notes
 
-## Research Notes
-
-### UI
-
+## Enemy AI
 - a
 
-### Other
+## Mechanics
+- a
 
+## Player Actions
+- a
+
+## UI
+- a
+
+## Other
 - a
