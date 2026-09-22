@@ -17,6 +17,23 @@ Think paper.io but with real life location data. Xplore is a progressive web app
 | Mark | DevOps Specialist | Sets up CI/CD pipelines, infrastructure resources, and distributes environment variables | 
 | Abbie | UI/UX Designer | Creates mockups and guides frontend deliverables to match |
 
+## Team Structure
+
+```mermaid
+flowchart TD
+    A["Josh<br/>Project Manager"]
+    B["Bryce<br/>Chief Architect"]
+
+    A --> C["Jocelyn<br/>Head of QA"]
+    B --> C
+
+    A --> D["Mark<br/>DevOps Specialist"]
+    B --> D
+
+    A --> E["Abbie<br/>UI/UX Designer"]
+    B --> E
+```
+
 ### Teams
 | Frontend | Backend |
 |----------|---------|
