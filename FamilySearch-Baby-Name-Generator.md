@@ -19,6 +19,6 @@ Our team consists of:
 
 ## Project
 
-Our working project can be found [here](https://github.com/sims610/baby-name)
+Our working project can be found [here](https://github.com/sims610/baby-name) and our Wiki is located [here](https://github.com/sims610/baby-name/wiki)
 
 Proposed by Nathan Sims
