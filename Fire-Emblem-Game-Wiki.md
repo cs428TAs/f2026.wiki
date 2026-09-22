@@ -16,7 +16,7 @@ info to add
 - a
 
 ## Level Design
-- Different map objectives include:
+- [Different map objectives include](https://www.reddit.com/r/fireemblem/comments/ghu02j/list_of_fire_emblem_game_objectives_and_the/):
    - Seize (Move a unit on a castle or throne and 'seize' it to complete the map to win)
    - Defeat Boss (Defeat boss to win)
    - Rout (Defeat all enemies to win)
