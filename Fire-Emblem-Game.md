@@ -32,3 +32,19 @@ To create different Enemy AI, we would want to use the Strategy Pattern from 340
 <br>
 
 Proposed by Tristan Weech
+
+# Group Project
+
+Organization Chart: 
+
+Github Link:
+
+## Research Notes
+
+### UI
+
+- a
+
+### Other
+
+- a
