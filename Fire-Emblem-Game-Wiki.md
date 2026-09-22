@@ -53,6 +53,7 @@ info to add
    - Using a staff or white magic: Lots of different calculations
    - Other actions (like dancing, stealing, or summoning): 10
 - [Hit Rate](https://fireemblem.fandom.com/wiki/Hit_Rate)
+- Variety of different [Battle Formulas](https://fireemblem.fandom.com/wiki/Battle_Formulas)
 
 ## Player Actions
 - a
