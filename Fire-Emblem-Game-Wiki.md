@@ -52,6 +52,7 @@ info to add
    - Killing an enemy: Lots of different calculations
    - Using a staff or white magic: Lots of different calculations
    - Other actions (like dancing, stealing, or summoning): 10
+- [Hit Rate](https://fireemblem.fandom.com/wiki/Hit_Rate)
 
 ## Player Actions
 - a
