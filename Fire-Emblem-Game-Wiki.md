@@ -45,7 +45,13 @@ info to add
    - Escape / Arrive (Move a unit on one of a few specific zones and 'escape' or 'arrive' to end the map)
 
 ## Mechanics
-- a
+- [Experience](https://fireemblemwiki.org/wiki/Experience)
+   - Experience needed for next level: 100 for most games
+   - Player deals no damage: 0 XP gain for most games
+   - Player deals damage but doesn't kill the enemy: Lots of different calculations
+   - Killing an enemy: Lots of different calculations
+   - Using a staff or white magic: Lots of different calculations
+   - Other actions (like dancing, stealing, or summoning): 10
 
 ## Player Actions
 - a
