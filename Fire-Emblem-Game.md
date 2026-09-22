@@ -1,4 +1,4 @@
-# Overview
+# Proposal Overview
 I think it would be really fun to create a small Fire Emblem Game. We can come up with whatever name we want, and whatever story we want. It would simply be a small turn based game with a story, different character types, and a small challenge to figure out how to balance the game to give all consumers / gamers a fun time. Here are some of my thoughts already to make this a simpler project for us to work with it.
 
 I'm pretty flexible with different opinions or ideas. I just think it would be fun to create this game, so if you feel like you have other ideas that could go into this game idea to improve it (while staying within scope), feel free to join the team and add your ideas to make the game more fleshed out and a better experience (add your passion to the project). 
@@ -32,19 +32,3 @@ To create different Enemy AI, we would want to use the Strategy Pattern from 340
 <br>
 
 Proposed by Tristan Weech
-
-# Group Project
-
-Organization Chart: 
-
-Github Link:
-
-## Research Notes
-
-### UI
-
-- a
-
-### Other
-
-- a
