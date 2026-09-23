@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird]]              | 0
 2   | [[Tony's board game website]]              | 0
 3   | [[Workout Tracker]]       | 0
-4   | [[Fire Emblem Game]] - [Wiki](https://github.com/cs428TAs/f2026/wiki/Fire-Emblem)     | 5
+4   | [[Fire Emblem Game]] - [Wiki](https://github.com/cs428TAs/f2026/wiki/Fire-Emblem-Game-Wiki)     | 5
 5   | [[Phone Macropad]] - [Wiki](https://github.com/KadenK/macrotouch/wiki) | 4
 6   | [[Choose Your Own Adventure Game]] | 0
 7   | [[Community Run‐on stories]] | 0
