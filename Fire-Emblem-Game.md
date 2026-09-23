@@ -1,6 +1,6 @@
 # Group Project 
 
-Wiki page linked here: [[Fire-Emblem-Game-Wiki]]
+Wiki page linked here: [[[Fire-Emblem-Game-Wiki]](https://github.com/BlueBomber49/FireEmblem2026/wiki)]
 
 # Proposal Overview
 I think it would be really fun to create a small Fire Emblem Game. We can come up with whatever name we want, and whatever story we want. It would simply be a small turn based game with a story, different character types, and a small challenge to figure out how to balance the game to give all consumers / gamers a fun time. Here are some of my thoughts already to make this a simpler project for us to work with it.
