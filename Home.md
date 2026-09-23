@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Workout Tracker]]       | 0
 4   | [[Fire Emblem Game]] - [Wiki](https://github.com/cs428TAs/f2026/wiki/Fire-Emblem-Game-Wiki)     | 5
 5   | [[Phone Macropad]] - [Wiki](https://github.com/KadenK/macrotouch/wiki) | 4
-6   | [[Choose Your Own Adventure Game]] | 0
+6   | [[Choose Your Own Adventure Game]] | 6
 7   | [[Community Run‐on stories]] | 0
 8   | [[3D File Structure Interface]] | 0
 9   | [[Self‐Hosted PDF Reader]] | 0
