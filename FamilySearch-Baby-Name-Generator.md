@@ -9,6 +9,9 @@ Our team consists of:
 - MJ Sung
 - Sunday Onwuchekwa
 
+## Organizational Chart
+
+
 ## Features
 
 * Generate potential baby names from your family tree.
