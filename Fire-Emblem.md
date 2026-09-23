@@ -1,1 +1,0 @@
-This is the wiki for the Fire Emblem Project.
