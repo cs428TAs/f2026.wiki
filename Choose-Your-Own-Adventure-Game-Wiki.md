@@ -22,7 +22,7 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 | Chief Architect    | Directs the creation of the game in Godot.                 | Jackson          |
 | Animation Director | Makes the art for the game.                 | Cecily           |
 | Story Writer       | Writes the story for the game.                 | Max              |
-| UI/UX Designer     | Makes sure interactive features work as inteded.              | Ella             |
+| UI/UX Designer     | Makes sure interactive features work as intended (buttons, menus, etc). Communicates with Chief architect to make sure these features fit into the overall game system, and the QA/Developer to ensure quality.              | Ella             |
 | QA Developer       | Assures the quality of the game.                 | Samuel           |
 
 # Technology Stack
