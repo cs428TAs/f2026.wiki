@@ -13,7 +13,7 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 [Class Discord](https://discord.com/channels/1545126136303059035/1550654648812183552)
 
 # Org Chart
-![image](link)
+<img src="https://github.com/ZonkeyZebra/ResourcesFor428/blob/main/Org%20Chart.png" alt="Org Chart" width="500" height="500">
 
 ## Role Responsibilities
 |Role                | Responsibilities | Members Assigned |
