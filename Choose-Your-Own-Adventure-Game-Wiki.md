@@ -9,21 +9,21 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 5. Max Miller
 6. Gavin Spens
 
-## Communication Methods
+## Project Resources
 [Class Discord](https://discord.com/channels/1545126136303059035/1550654648812183552)
 
 # Org Chart
 ![image](link)
 
 ## Role Responsibilities
-|Role             | Responsibilities | Members Assigned |
-|-----------------|------------------| ---------------- |
-| Project Manager | TBD              | TBD              |
-| Chief Architect | TBD              | TBD              |
-| TBD             | TBD              | TBD              |
-| TBD             | TBD              | TBD              |
-| TBD             | TBD              | TBD              |
-| TBD             | TBD              | TBD              |
+|Role                | Responsibilities | Members Assigned |
+|--------------------|------------------| ---------------- |
+| Project Manager    | Manages the project and makes sure all tasks are going smoothly.             | Gavin            |
+| Chief Architect    | Directs the creation of the game in Godot.                 | Jackson          |
+| Animation Director | Makes the art for the game.                 | Cecily           |
+| Story Writer       | Writes the story for the game.                 | Max              |
+| UI/UX Designer     | Makes sure interactive features work as inteded.              | Ella             |
+| QA Developer       | Assures the quality of the game.                 | Samuel           |
 
 # Technology Stack
 - [Godot](https://godotengine.org)
