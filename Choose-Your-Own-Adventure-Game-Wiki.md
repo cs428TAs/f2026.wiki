@@ -33,4 +33,6 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 
 # Project Deliverables
 
-# Status Reports
+# Status Reports - [Google Sheets Link](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
+Status Report 01
+<img width="924" height="592" alt="Screenshot 2026-09-26 at 8 30 05 PM" src="https://github.com/user-attachments/assets/c7aec3d2-08fa-4106-ad82-3118cc137613" />
