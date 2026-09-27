@@ -1,8 +1,5 @@
 other wiki [here](https://github.com/ABCambridge/quizlet/wiki/Quizlet-But-Good-%E2%80%90-Home). Will migrate eventually.
 
-# Contents 
-
-
 # Deliverables
 
 ## Deliverable 2: Organization
