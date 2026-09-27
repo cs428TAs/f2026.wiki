@@ -1,4 +1,4 @@
-other wiki [here](https://github.com/ABCambridge/quizlet/wiki/Quizlet-But-Good-%E2%80%90-Home). Will migrate eventually.
+other wiki [here](https://github.com/ABCambridge/quizlet/wiki). Will migrate eventually.
 
 # Deliverables
 
