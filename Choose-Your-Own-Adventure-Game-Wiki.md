@@ -31,7 +31,7 @@ Done
 | Animation Director | Makes the art for the game. Will communicate with the Story Writer to figure out which scenes of art need to be made and works with the Designers and Developers to make sure it works with controls.                | Cecily           |
 | Story Writer       | Writes the story for the game. Communicates with all parties requirements needed to progress the story.                | Max              |
 | UI/UX Designer     | Makes sure interactive features work as intended (buttons, menus, etc). Communicates with Chief architect to make sure these features fit into the overall game system, and the QA/Developer to ensure quality.              | Ella             |
-| QA Developer       | Assures the quality of the game. Works with all team members and alerts them to issues.                | Samuel           |
+| QA / Developer       | Assures the quality of the game. Works with all team members and alerts them to issues.                | Samuel           |
 
 
 ## Deliverable 3: Requirements
