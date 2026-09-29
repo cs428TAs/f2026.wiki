@@ -32,8 +32,15 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 - Other
 
 # Project Deliverables
-## Deliverable 3
-### thingy
+## Deliverable 3: Requirements
+### Initial Demo:
+Desktop point-and-click game functionality, keeping track of the current scene and path. Some key scene art, but no animations yet
+
+### Second Demo:
+Desktop point-and-click game with some animated scenes. Only the most important scenes will exist for this demo. Functionality includes local saves.
+
+### Final Product:
+Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves and a home screen and map detailing which story paths the user has already completed.
 
 # Status Reports - [Google Sheets Link](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
 Status Report 01
