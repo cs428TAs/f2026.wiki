@@ -12,19 +12,6 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 ## Project Resources
 [Class Discord](https://discord.com/channels/1545126136303059035/1550654648812183552)
 
-# Org Chart
-<img src="https://github.com/ZonkeyZebra/ResourcesFor428/blob/main/Org%20Chart.png" alt="Org Chart" width="500" height="500">
-
-## Role Responsibilities
-|Role                | Responsibilities | Members Assigned |
-|--------------------|------------------| ---------------- |
-| Project Manager    | Manages the project and makes sure all tasks are going smoothly. Communicates with all team members about their time and progress.             | Gavin            |
-| Chief Architect    | Directs the creation of the game in Godot. Works with and communicates with Designers and Developers to get all mechanics and technical parts working.                 | Jackson          |
-| Animation Director | Makes the art for the game. Will communicate with the Story Writer to figure out which scenes of art need to be made and works with the Designers and Developers to make sure it works with controls.                | Cecily           |
-| Story Writer       | Writes the story for the game. Communicates with all parties requirements needed to progress the story.                | Max              |
-| UI/UX Designer     | Makes sure interactive features work as intended (buttons, menus, etc). Communicates with Chief architect to make sure these features fit into the overall game system, and the QA/Developer to ensure quality.              | Ella             |
-| QA Developer       | Assures the quality of the game. Works with all team members and alerts them to issues.                | Samuel           |
-
 # Technology Stack
 - [Godot](https://godotengine.org)
 - Animation/Drawing
@@ -34,8 +21,18 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 # Project Deliverables
 ## Deliverable 1: Wiki
 Done
-## Deliverable 2: Org Chart
+## Deliverable 2: Org Chart and Role Responsibilities
 <img src="https://github.com/ZonkeyZebra/ResourcesFor428/blob/main/Org%20Chart.png" alt="Org Chart" width="500" height="500">
+
+|Role                | Responsibilities | Members Assigned |
+|--------------------|------------------| ---------------- |
+| Project Manager    | Manages the project and makes sure all tasks are going smoothly. Communicates with all team members about their time and progress.             | Gavin            |
+| Chief Architect    | Directs the creation of the game in Godot. Works with and communicates with Designers and Developers to get all mechanics and technical parts working.                 | Jackson          |
+| Animation Director | Makes the art for the game. Will communicate with the Story Writer to figure out which scenes of art need to be made and works with the Designers and Developers to make sure it works with controls.                | Cecily           |
+| Story Writer       | Writes the story for the game. Communicates with all parties requirements needed to progress the story.                | Max              |
+| UI/UX Designer     | Makes sure interactive features work as intended (buttons, menus, etc). Communicates with Chief architect to make sure these features fit into the overall game system, and the QA/Developer to ensure quality.              | Ella             |
+| QA Developer       | Assures the quality of the game. Works with all team members and alerts them to issues.                | Samuel           |
+
 
 ## Deliverable 3: Requirements
 ### Initial Demo:
