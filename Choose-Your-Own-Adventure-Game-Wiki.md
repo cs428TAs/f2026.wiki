@@ -32,6 +32,8 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 - Other
 
 # Project Deliverables
+## Deliverable 3
+### thingy
 
 # Status Reports - [Google Sheets Link](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
 Status Report 01
