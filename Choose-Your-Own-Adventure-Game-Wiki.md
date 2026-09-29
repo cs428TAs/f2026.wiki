@@ -32,6 +32,10 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 - Other
 
 # Project Deliverables
+## Deliverable 1: Wiki
+Done
+## Deliverable 2: Org Chart
+<img src="https://github.com/ZonkeyZebra/ResourcesFor428/blob/main/Org%20Chart.png" alt="Org Chart" width="500" height="500">
 ## Deliverable 3: Requirements
 ### Initial Demo:
 Desktop point-and-click game functionality using Godot, keeping track of the current scene and path. Some key scene art, but no animations yet
