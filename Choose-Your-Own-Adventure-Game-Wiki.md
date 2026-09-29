@@ -45,7 +45,8 @@ Desktop point-and-click game with some animated scenes. Only the most important 
 - create animations for key scenes
 
 ### Final Product:
-Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves, a home screen, and a map detailing which story paths the user has already completed.
+Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves, a home screen, and a map detailing which story paths the user has already completed. Implement timed scenes that require quick reflexes to push one of the buttons
+- figure out timed scenes
 - create animations for all scenes
 - create home page and map
 
