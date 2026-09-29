@@ -40,12 +40,14 @@ Desktop point-and-click game functionality using Godot, keeping track of the cur
 - create static art for most important scenes
 
 ### Second Demo:
-Desktop point-and-click game with some animated scenes. Only the most important scenes will exist for this demo. Functionality includes local saves. Every planned scene should have a placeholder scene with simple buttons
+Desktop point-and-click game with some animated scenes. Only the most important scenes will exist for this demo. Functionality includes local saves. Every planned scene should have a placeholder scene with simple buttons. The game will have multiple endings and the user can play through each ending without closing the game
+- implement placeholder scenes
 - figure out local saves in godot
 - create animations for key scenes
+- make game endings
 
 ### Final Product:
-Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves, a home screen, and a map detailing which story paths the user has already completed. Implement timed scenes that require quick reflexes to push one of the buttons
+Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves, a home screen, and a map detailing which story paths the user has already completed. Implement timed scenes that require quick reflexes to push one of the buttons. Add a completion bonus for a user who can get every possible ending and every possible failed path.
 - figure out timed scenes
 - create animations for all scenes
 - create home page and map
