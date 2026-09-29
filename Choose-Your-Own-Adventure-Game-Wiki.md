@@ -20,7 +20,7 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 
 # Project Deliverables
 ## Deliverable 1: Wiki
-Done
+You are here
 ## Deliverable 2: Org Chart and Role Responsibilities
 <img src="https://github.com/ZonkeyZebra/ResourcesFor428/blob/main/Org%20Chart.png" alt="Org Chart" width="500" height="500">
 
