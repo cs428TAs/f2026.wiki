@@ -34,13 +34,25 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 # Project Deliverables
 ## Deliverable 3: Requirements
 ### Initial Demo:
-Desktop point-and-click game functionality, keeping track of the current scene and path. Some key scene art, but no animations yet
+Desktop point-and-click game functionality using Godot, keeping track of the current scene and path. Some key scene art, but no animations yet
+- learn godot, create basic point-and-click between scenes functionality
+- design storyline
+- create art for most important scenes
 
 ### Second Demo:
 Desktop point-and-click game with some animated scenes. Only the most important scenes will exist for this demo. Functionality includes local saves.
+- figure out local saves in godot
+- create animations for key scenes
 
 ### Final Product:
-Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves and a home screen and map detailing which story paths the user has already completed.
+Desktop point-and-click game with full animated scenes. Every scene in the storyboard will have animations. Functionality includes local saves, a home screen, and a map detailing which story paths the user has already completed.
+- create animations for all scenes
+- create home page and map
+
+### What it isn't:
+- no website (possible extension?)
+- no complex game mechanics (point and click)
+- no 3d animations or 3d visuals
 
 # Status Reports - [Google Sheets Link](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
 Status Report 01
