@@ -93,6 +93,8 @@ The Database Developer manages the data layer of the BabyNames application. He d
 * Maintain data relationships and integrity.
 * Improve database performance when needed.
 * Work with the Server & API Engineer on data integration.
+## Requirements Document
+[Requirements](https://docs.google.com/document/d/1Gph4nlHh4-Yu4uR8TlfpepZ2PGv38XXclZVQqk8MJqQ/edit?usp=sharing)
 
 ## Features
 
