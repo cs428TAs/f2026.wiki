@@ -49,6 +49,81 @@ flowchart TD
 - Abbie: App mockups
 - Jocelyn: Pull request and code management processes (create an organization)
 
+## Requirements
+### Demo 1 — Prototype
+
+* **Map**
+
+  * Display a map where a user's walk can be represented.
+  * Show a walking path on the map using mock or prototype data.
+
+* **Walk Tracking**
+
+  * Allow the user to **start a walk**.
+  * Allow the user to **end a walk**.
+  * Display the walk/path on the map.
+
+* **Territory Claiming**
+
+  * Show a mockup of what claiming territory will look like.
+  * Demonstrate how a completed walk could result in claimed territory.
+
+* **User Registration**
+
+  * Allow users to register an account.
+
+### Demo 2 — WIP
+
+The application should move from a prototype to functional location tracking and territory claiming.
+
+* **Active Location Tracking**
+
+  * Track the user's location while they are walking.
+  * Update the user's path on the map as they move.
+
+* **Territory Claiming**
+
+  * Allow the user to complete a walk.
+  * Convert the completed walk into claimed territory.
+  * Associate the claimed territory with the user.
+
+### Final Demo
+
+The final application should support multiple users and allow users to see the territories claimed by other players.
+
+* **Multiple Users**
+
+  * Support multiple registered users.
+  * Display multiple users' territories on the map.
+
+* **Territory Map**
+
+  * Show the user's own claimed territory.
+  * Show other players' claimed territories.
+  * Identify which player owns each territory.
+
+
+### Future / Stretch Goals
+
+These features are not required for the initial implementation but may be considered if time allows.
+
+* **Territory Stealing**
+
+  * Allow players to capture territory belonging to other players.
+  * Update territory ownership when territory is captured.
+
+### Non-Goals
+
+The following features are explicitly outside the scope of the project:
+
+* Workout tracking
+* Speed tracking
+* Chat features
+* Offline mode
+* Friends
+* Groups
+* Teams
+
 ### GitHub
 Mark: `mbird13`
 Josh: `joshuahala`
