@@ -137,3 +137,8 @@ Bryce: `bolasson`
 <img src="https://github.com/user-attachments/assets/7dc4b0a4-ef5c-48de-ab89-5890fb6dbb49"
      alt="Pert Chart"
      width="700">
+
+### Gantt Chart
+🟧 - Frontend   |   🟦 - Backend   |   🟥 - DevOps
+
+<img width="700" alt="Xplore Gantt Chart" src="https://github.com/user-attachments/assets/e996c434-7094-4f6f-8fb6-952de8ff01ca" />
