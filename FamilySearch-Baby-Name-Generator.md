@@ -11,7 +11,8 @@ Our team consists of:
 
 ## Weekly Reports
 
-1. Week 1: [09-26-2026](https://byu.box.com/s/fmzwq5vewmf9x6hdq4qmc27ouqljkk18)
+- Week 1: [09-26-2026](https://byu.box.com/s/fmzwq5vewmf9x6hdq4qmc27ouqljkk18)
+- Week 2: [10-03-2026](https://byu.box.com/s/x8lyi1n55oielkapvtyskrzhodiytp2m)
 
 ## Organizational Chart
 <img width="1024" height="472" alt="BabyNames_Org_Chart_1" src="https://github.com/user-attachments/assets/2d1b9a73-942c-40db-acfb-db6c4a002422" />
