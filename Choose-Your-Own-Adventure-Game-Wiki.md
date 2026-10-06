@@ -11,6 +11,7 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 
 ## Project Resources
 [Class Discord](https://discord.com/channels/1545126136303059035/1550654648812183552)
+
 [GitHub Repository](https://github.com/Juicy-J02/CYOA)
 
 # Technology Stack
