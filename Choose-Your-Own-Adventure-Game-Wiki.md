@@ -14,7 +14,7 @@ This will be a Choose Your Own Adventure Game with varying branching story paths
 
 # Technology Stack
 - [Godot](https://godotengine.org)
-- Animation/Drawing
+- Animation/Drawing using [FireAlpaca](https://firealpaca.com)
 - Story Creation
 - Other
 
