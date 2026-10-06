@@ -56,7 +56,7 @@ Desktop point-and-click game with some animated scenes and the rest with animati
 - create home page and map
 
 ### What it isn't:
-- no website (possible extension?)
+- no website
 - no complex game mechanics (point and click)
 - no 3d animations or 3d visuals
 - not a 100% animated game. Most scenes use animatics.
