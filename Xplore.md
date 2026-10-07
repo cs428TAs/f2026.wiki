@@ -132,7 +132,7 @@ Abbie: `abbie-barton`
 Bryce: `bolasson`
 
 [Status Report 1](https://docs.google.com/spreadsheets/d/1svMC-euiYOx1ALTnjW0c9t3UTMV3cbbg/edit?gid=1478107227#gid=1478107227)
-
+[Status Report 2](https://docs.google.com/spreadsheets/d/1hywFyW7sAfvI5KtXkXEGjiiOn6KE2K3_/edit?usp=sharing&ouid=113909373553032532210&rtpof=true&sd=true)
 ### Pert Chart
 <img src="https://github.com/user-attachments/assets/7dc4b0a4-ef5c-48de-ab89-5890fb6dbb49"
      alt="Pert Chart"
