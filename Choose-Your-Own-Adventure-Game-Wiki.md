@@ -63,9 +63,9 @@ Desktop point-and-click game with some animated scenes and the rest with animati
 - not a 100% animated game. Most scenes use animatics.
 
 ## Deliverable 4: PERT and Gantt charts
-<img width="1612" height="525" alt="PERT Chart" src="https://github.com/user-attachments/assets/cf08798b-062b-4bb1-ae5d-4e4df29991c5" />
+<img width="1612" height="300" alt="PERT Chart" src="https://github.com/user-attachments/assets/cf08798b-062b-4bb1-ae5d-4e4df29991c5" />
 
-<img width="1626" height="791" alt="Gantt Chart" src="https://github.com/user-attachments/assets/2760ebef-0934-487b-a506-84123575f978" />
+<img width="1626" height="525" alt="Gantt Chart" src="https://github.com/user-attachments/assets/2760ebef-0934-487b-a506-84123575f978" />
 
 # Status Reports - [Link to all reports](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
 
