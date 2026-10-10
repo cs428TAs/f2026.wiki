@@ -143,3 +143,6 @@ Bryce: `bolasson`
 🟧 - Frontend   |   🟦 - Backend   |   🟥 - DevOps
 
 <img width="700" alt="Xplore Gantt Chart" src="https://github.com/user-attachments/assets/e996c434-7094-4f6f-8fb6-952de8ff01ca" />
+
+### Deliverable 5
+[Architecture & Design Document](https://docs.google.com/document/d/1JDESCsV3i9iAKgpAjDTV9fuIlVuF3srEW7A6lF2wcOg/edit?usp=sharing)
