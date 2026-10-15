@@ -112,6 +112,10 @@ _Red or orange rectangular shapes and arrows indicate the critical path._
 
 [View LittleRoot Gantt Chart](https://byu.box.com/s/t43aq1baamay42ucd2ee4kvpyq7ira52) OR [Download LittleRoot Gantt Chart](https://github.com/user-attachments/files/33216669/LittleRoot-Gantt-Chart.xlsx)
 
+## Architecture and Design Document
+
+[Architecture & Design](https://byu.box.com/s/y48zigkl3i9boyy15h1081nay1x4jzic)
+
 ## Features
 
 * Generate potential baby names from your family tree.
