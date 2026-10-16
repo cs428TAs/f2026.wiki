@@ -67,6 +67,10 @@ Desktop point-and-click game with some animated scenes and the rest with animati
 
 <img width="1626" height="525" alt="Gantt Chart" src="https://github.com/user-attachments/assets/2760ebef-0934-487b-a506-84123575f978" />
 
+## Deliverable 5: Architecture and Design Document
+
+[Architecture Design.docx.pdf](https://github.com/user-attachments/files/33520541/Architecture.Design.docx.pdf)
+
 # Status Reports - [Link to all reports](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
 
 ### Status Report 01
