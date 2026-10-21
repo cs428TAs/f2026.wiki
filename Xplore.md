@@ -149,4 +149,4 @@ Bryce: `bolasson`
 [Architecture & Design Document](https://docs.google.com/document/d/1JDESCsV3i9iAKgpAjDTV9fuIlVuF3srEW7A6lF2wcOg/edit?usp=sharing)
 
 ### Deliverable 6
-[Test/SQA](https://docs.google.com/document/d/1KZqliEwNnCBK25WY_B99lg8PxnaifUCDIiJVGAh4lCk/edit?usp=sharing)
+[Test/SQA Document](https://docs.google.com/document/d/1KZqliEwNnCBK25WY_B99lg8PxnaifUCDIiJVGAh4lCk/edit?usp=sharing)
