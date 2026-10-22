@@ -117,6 +117,10 @@ _Red or orange rectangular shapes and arrows indicate the critical path._
 
 [Architecture & Design](https://byu.box.com/s/y48zigkl3i9boyy15h1081nay1x4jzic)
 
+## Test/SQA
+
+[Test/SQA Document](https://byu.box.com/s/qr5kmzc1atxupquh25avu58lgy949xzy)
+
 ## Features
 
 * Generate potential baby names from your family tree.
