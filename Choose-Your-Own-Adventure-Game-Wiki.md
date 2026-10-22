@@ -71,6 +71,10 @@ Desktop point-and-click game with some animated scenes and the rest with animati
 
 [Architecture Design.docx.pdf](https://github.com/user-attachments/files/33520541/Architecture.Design.docx.pdf)
 
+## Deliverable 6: Test/SQA Plan
+
+[CYOA Game — Test Plan & SQA.docx](https://github.com/user-attachments/files/33794700/CYOA.Game.Test.Plan.SQA.docx)
+
 # Status Reports - [Link to all reports](https://docs.google.com/spreadsheets/d/1MTnNFUohR3xuhCuS2AwEF1nuT0B8pP67OkJZz0g7dXI/edit?usp=sharing)
 
 ### Status Report 01
