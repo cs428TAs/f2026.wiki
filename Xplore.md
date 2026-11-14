@@ -138,6 +138,7 @@ Bryce: `bolasson`
 [Status Report 5](https://docs.google.com/spreadsheets/d/1U3H2mX_0RGj8uczVnRX35S9AWpIuth8A/edit?gid=784943398#gid=784943398)
 [Status Report 6](https://docs.google.com/spreadsheets/d/15N7R0-A4D2VdbLnCM9LqwjLwYY0AKkqs/edit?gid=784943398#gid=784943398)
 [Status Report 7](https://docs.google.com/spreadsheets/d/1E9Y4Q1kiMeYKeps8Eo7vjM-ZwLkvfqN4/edit?gid=784943398#gid=784943398)
+[Status Report 8](https://docs.google.com/spreadsheets/d/1N2hXVHnjkJjLAj-Oz00m7Jtqhh4rN4EU/edit?usp=sharing&ouid=113909373553032532210&rtpof=true&sd=true)
 ### Pert Chart
 <img src="https://github.com/user-attachments/assets/7dc4b0a4-ef5c-48de-ab89-5890fb6dbb49"
      alt="Pert Chart"
