@@ -18,6 +18,7 @@ Our team consists of:
 - Week 5: [10-24-2026](https://byu.box.com/s/vf4d5u0lj3isq1zv4vwd50f2tg87fpop)
 - Week 6: [10-31-2026](https://byu.box.com/s/vt36h415vcjh185ux9z0jvmdoxely8ui)
 - Week 7: [11-7-2026](https://byu.box.com/s/cze28jvvgffd5j6ug9oubng33zkn60wc)
+- Week 8: [11-14-2026](https://byu.box.com/s/hx2b1wcxeizzgwb9qcwn5du5ng15tcew)
 
 ## Organizational Chart
 <img width="1024" height="472" alt="BabyNames_Org_Chart_1" src="https://github.com/user-attachments/assets/2d1b9a73-942c-40db-acfb-db6c4a002422" />
