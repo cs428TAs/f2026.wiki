@@ -100,3 +100,6 @@ Desktop point-and-click game with some animated scenes and the rest with animati
 
 ### Status Report 08
 <img width="917" height="587" alt="Screenshot 2026-11-17 185427" src="https://github.com/user-attachments/assets/6280bd34-ac14-4d95-a415-c02626334b56" />
+
+### Status Report 09
+<img width="928" height="624" alt="Screenshot 2026-11-21 at 10 08 38 PM" src="https://github.com/user-attachments/assets/6b6723f5-c843-49d3-bbbd-1f4c18f490f1" />
